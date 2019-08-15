@@ -24,3 +24,5 @@ fetch code available at https://bitbucket.org/nagasudhirpulla/frc_analysis/src/m
 https://www.dev2qa.com/ajax-xmlhttprequest-get-post-example/
 
 https://stackoverflow.com/questions/39519246/make-xmlhttprequest-post-using-json
+
+https://stackoverflow.com/questions/6158933/how-is-an-http-post-request-made-in-node-js
