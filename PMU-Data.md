@@ -20,5 +20,7 @@ meas_id:string: number[],
 
 fetch code available at https://bitbucket.org/nagasudhirpulla/frc_analysis/src/master/static/event_explorer.js
 
-make ajax post request without jquery https://www.dev2qa.com/ajax-xmlhttprequest-get-post-example/, 
+## make ajax post request without jquery 
+https://www.dev2qa.com/ajax-xmlhttprequest-get-post-example/
+
 https://stackoverflow.com/questions/39519246/make-xmlhttprequest-post-using-json
