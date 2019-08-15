@@ -17,3 +17,5 @@ meas_id:string: number[],
 'time': string[]
 }
 ```
+
+fetch code available at https://bitbucket.org/nagasudhirpulla/frc_analysis/src/master/static/event_explorer.js
