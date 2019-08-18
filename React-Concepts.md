@@ -1,3 +1,9 @@
+## React development setup
+Use create-react-app - https://code.visualstudio.com/docs/nodejs/reactjs-tutorial
+```
+npm install -g create-react-app
+```
+
 ## Context in React
 Official react context explanation - https://reactjs.org/docs/context.html
 
