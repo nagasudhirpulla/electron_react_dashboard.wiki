@@ -1,7 +1,7 @@
 <p align="center">
 <img width="100" height="100" src="https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/assets/img/app_logo.png">
 <br/>
-<span><b>Create amazing dashboards using <i>Electron Dashboard</i></b></span>
+<span><b>Create compelling dashboards using <i>Electron Dashboard</i></b></span>
 </p>
 
 <kbd><img src="https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/wiki_assets/showcase.gif" /></kbd>
