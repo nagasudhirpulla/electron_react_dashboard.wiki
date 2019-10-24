@@ -22,6 +22,9 @@
 ## Open and Save dashboards
 <kbd><img src="https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/wiki_assets/open_save_widget.gif" /></kbd>
 
+## You can change the look and feel
+<kbd><img src="https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/wiki_assets/custom_widget_colors.png" /></kbd>
+
 ## New Data sources via Data Adapters
 <kbd><img src="https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/wiki_assets/data_adapters_screen.png" /></kbd>
 
