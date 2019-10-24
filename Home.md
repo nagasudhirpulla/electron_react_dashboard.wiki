@@ -1,39 +1,38 @@
 ## Create amazing dashboards using *Electron Dashboard*
-![Showcase Slide](https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/wiki_assets/showcase.gif)
+<kbd><img src="https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/wiki_assets/showcase.gif" /></kbd>
 
 ## Grab and move widgets intuitively
-![Grab Move Slide](https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/wiki_assets/grab_move.gif)
+<kbd><img src="https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/wiki_assets/grab_move.gif" /></kbd>
 
 ## Resize intuitively using Resize handles
-![Resize Slide](https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/wiki_assets/resize_widget.gif)
+<kbd><img src="https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/wiki_assets/resize_widget.gif" /></kbd>
 
 ## Duplicate widgets with ease
-![Duplicate Slide](https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/wiki_assets/duplicate_widget.gif)
+<kbd><img src="https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/wiki_assets/duplicate_widget.gif" /></kbd>
 
 ## Download button to export widget data
-![Download Slide](https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/wiki_assets/export_widget_data.gif)
-
+<kbd><img src="https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/wiki_assets/export_widget_data.gif" /></kbd>
 
 ## Supports Responsive Layouts
-![Responsive Slide](https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/wiki_assets/responsive_layout.gif)
+<kbd><img src="https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/wiki_assets/responsive_layout.gif" /></kbd>
 
 ## Refresh one or all widgets
-![Refresh Slide](https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/wiki_assets/refresh_widgets.gif)
+<kbd><img src="https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/wiki_assets/refresh_widgets.gif" /></kbd>
 
 ## Open and Save dashboards
-![Open and Save Slide](https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/wiki_assets/open_save_widget.gif)
+<kbd><img src="https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/wiki_assets/open_save_widget.gif" /></kbd>
 
 ## New Data sources via Data Adapters
-![Data Adapters Slide](https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/wiki_assets/data_adapters_screen.png)
+<kbd><img src="https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/wiki_assets/data_adapters_screen.png" /></kbd>
 
 ## Widget editing screen
-![Widget editing Slide](https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/wiki_assets/widget_edit_screen.png)
+<kbd><img src="https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/wiki_assets/widget_edit_screen.png" /></kbd>
 
 ## Application settings screen
-![Application settings Slide](https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/wiki_assets/app_settings_screen.png)
+<kbd><img src="https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/wiki_assets/app_settings_screen.png" /></kbd>
 
 ## Dashboard and Data Refresh Configuration Screen
-![Dashboard Config Slide](https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/wiki_assets/dashboard_config_screen.png)
+<kbd><img src="https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/wiki_assets/dashboard_config_screen.png" /></kbd>
 
 ##  What's different
 * The difference between Electron React Dashboard and Grafana is that Grafana is browser based and Electron React Dashboard is standalone application.
