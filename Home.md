@@ -1,4 +1,4 @@
-## Create amazing dashboards using Electron Dashboard
+## Create amazing dashboards using *Electron Dashboard*
 ![Showcase Slide](https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/wiki_assets/showcase.gif)
 
 ## Grab and move widgets intuitively
