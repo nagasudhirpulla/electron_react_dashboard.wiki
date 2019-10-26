@@ -46,3 +46,10 @@
 * The difference between Electron React Dashboard and Grafana is that Grafana is browser based and Electron React Dashboard is standalone application.
 We can create child windows for scenarios like measurement pickers etc.
 * The difference between Electron React Dashboard and Tableu is that we can't customize it and can't create custom data sources and behaviors.
+
+## Open source frameworks and tools used
+This project was not possible without these tools and frameworks
+* react-grid-layout
+* react
+* typescript
+* Formik
