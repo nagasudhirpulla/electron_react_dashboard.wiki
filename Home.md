@@ -53,3 +53,6 @@ This project was not possible without these tools and frameworks
 * [React](https://github.com/facebook/react)
 * [TypeScript](https://github.com/Microsoft/TypeScript)
 * [Formik](https://github.com/jaredpalmer/formik)
+
+## Download
+You can download the software for windows [here](https://drive.google.com/file/d/139DxtNcYZkFw9LLvxiW1bIIi8wMZ1y82/view?usp=sharing)
