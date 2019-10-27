@@ -49,7 +49,7 @@ We can create child windows for scenarios like measurement pickers etc.
 
 ## Open source frameworks and tools used
 This project was not possible without these tools and frameworks
-* react-grid-layout
-* react
-* typescript
-* Formik
+* [React-grid-layout](https://github.com/STRML/react-grid-layout)
+* [React](https://github.com/facebook/react)
+* [TypeScript](https://github.com/Microsoft/TypeScript)
+* [Formik](https://github.com/jaredpalmer/formik)
