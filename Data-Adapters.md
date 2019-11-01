@@ -43,7 +43,7 @@ The following is the description of the manifest.json file properties
 **is_adapter_config_ui_present** - Whether data adapter configuration UI is provided by the data adapter
 
 ### How it works
-### Open Adapter configuration UI
+### Opening Data Adapter configuration UI
 When user clicks the Configure adapter button in Data Adapters screen, Electron Dashboard will run the command
 ```
 DummyDataAdapter.exe --config_adapter
