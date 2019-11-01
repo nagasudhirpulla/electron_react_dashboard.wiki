@@ -76,7 +76,7 @@ where ts is timestamp expressed in UNIX epoch milliseconds and val is the numeri
 
 ``` DummyDataAdapter.exe --from_time <from_time> --to_time <to_time> --meas_id <meas_id> --include_quality```
 
-is executed, the expected timeseries data string would be
+is executed, the expected timeseries data string in the console would be
 
 ```
 ts1, val1, qual1, ts2, val2, qual2, ts3, val3, qual3, ...
