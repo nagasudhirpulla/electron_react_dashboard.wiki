@@ -23,14 +23,23 @@ A sample manifest file can look as shown below
 }
 ```
 The following is the description of the manifest.json file properties
+
 **entry** - Filename of the exe file that will be run Electron Dashboard for fetching data
+
 **name** - A unique name by which the data adapter will be displayed in Electron Dashboard
+
 **app_id** - A unique app_id by which the data adapter folder will be stored in Electron Dashboard's internal folder
+
 **out_types** - Types of data that can be extracted from the data adapter. Currently supports only "timeseries"
+
 **single_meas** - Whether single measurement fetching is supported
+
 **multi_meas** - Whether multiple measurements fetching is supported. Currently not supported
+
 **quality_option** - Whether data quality information can be fetched by the data adapter
+
 **is_meas_picker_present** - Whether measurement picker is provided by the data adapter
+
 **is_adapter_config_ui_present** - Whether data adapter configuration UI is provided by the data adapter
 
 ### How it works
