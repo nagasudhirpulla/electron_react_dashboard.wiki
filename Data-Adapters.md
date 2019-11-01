@@ -58,8 +58,7 @@ When user clicks on the measurement picker button in series editing screen, Elec
 DummyDataAdapter.exe --show_meas_picker
 ```
 * The Data adapter should open its Measurement Picker UI by recognizing the argument --show_meas_picker
-* After user picks the measurement, the adapter should write a string to the console in the following format and close itself.
-```measurementId, measurementName, measurementDescription```
+* After user picks the measurement, the adapter should write a string to the console in the format ```measurementId, measurementName, measurementDescription``` and close itself.
 
 ### Fetching data from data adapter
 * To fetch data of a measurement Id from data adapter, Electron dashboard will run the following command
