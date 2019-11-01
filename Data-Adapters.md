@@ -65,7 +65,7 @@ DummyDataAdapter.exe --show_meas_picker
 ```
 DummyDataAdapter.exe --from_time <from_time> --to_time <to_time> --meas_id <meas_id>
 ```
-and waits for the result. <meas_id> is the measurement id, from_time and to_time are the timestamps expressed in UNIX epoch milliseconds.
+and waits for the result. <meas_id> is the measurement id, <from_time> and <to_time> are the timestamps expressed in UNIX epoch milliseconds.
 * Data adapter should write the timeseries data string to console as shown below
 ```
 ts1, val1, ts2, val2, ts3, val3 ...
