@@ -11,15 +11,15 @@ You can support new data sources in Electron Dashboard via **Data Adapters**
 A sample manifest file can look as shown below
 ``` json
 {
-    "entry": "DummyDataAdapter.exe",
-    "name": "DummyAdapter",
+    "entry": "ElectronDashboardDummyDataAdapter.exe",
+    "name": "DummyData",
     "app_id": "DummyDataAdapter",
     "out_types": ["timeseries"],
     "single_meas": true,
     "multi_meas": false,
-    "quality_option": false,
-    "is_meas_picker_present": false,
-    "is_adapter_config_ui_present": false
+    "quality_option": true,
+    "is_meas_picker_present": true,
+    "is_adapter_config_ui_present": true
 }
 ```
 The following is the description of the manifest.json file properties
