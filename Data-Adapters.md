@@ -52,7 +52,7 @@ DummyDataAdapter.exe --config_adapter
 
 The Data adapter should open its configuration UI by recognizing the argument --config_adapter
 
-### Open Measurement Picker
+### Opening Measurement Picker
 When user clicks on the measurement picker button in series editing screen, Electron Dashboard runs the following command
 ```
 DummyDataAdapter.exe --show_meas_picker
@@ -61,7 +61,7 @@ DummyDataAdapter.exe --show_meas_picker
 * After user picks the measurement, the adapter should write a string to the console in the following format and close itself.
 ```measurementId, measurementName, measurementDescription```
 
-### Fetch data from data adapter
+### Fetching data from data adapter
 * To fetch data of a measurement Id from data adapter, Electron dashboard will run the following command
 ```
 DummyDataAdapter.exe --from_time <from_time> --to_time <to_time> --meas_id <meas_id>
