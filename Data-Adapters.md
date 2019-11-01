@@ -73,4 +73,4 @@ is executed, the expected timeseries data string would be
 ```
 ts1, val1, qual1, ts2, val2, qual2, ts3, val3, qual3, ...
 ```
-where qual should be one of the values in 0,1,2,3, where ```0=GOOD, 1=BAD, 2=SUSPECT, 3=REPLACED```
+where qual should be one of the values in 0,1,2,3. Electron interprets them as ```0=GOOD, 1=BAD, 2=SUSPECT, 3=REPLACED```
