@@ -6,6 +6,7 @@ You can support new data sources in Electron Dashboard via **Data Adapters**
 * A snapshot of a sample Data Adapter folder is shown below
 ![Data Adapter Folder Snapshot](https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/wiki_assets/DataAdapterFolder.png)
 * Sample code for a Data Adapter that serves random data is hosted [here](https://github.com/nagasudhirpulla/electron_dashboard_dummy_data_adapter). You can use this template project to create your own data adapter
+* Code for a Data Adapter plugin that serves time series data from excel files is hosted [here](https://github.com/nagasudhirpulla/electron_dashboard_excel_adapter).
 
 ### Manifest file
 A sample manifest file can look as shown below
