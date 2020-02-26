@@ -44,23 +44,6 @@ The following is the description of the manifest.json file properties
 - **is_adapter_config_ui_present** - Whether data adapter configuration UI is provided by the data adapter
 
 ### How it works
-### Opening Data Adapter configuration UI
-When user clicks the Configure adapter button in Data Adapters screen, Electron Dashboard will run the command
-```
-DummyDataAdapter.exe --config_adapter
-```
-![Adapter Config UI](https://raw.githubusercontent.com/nagasudhirpulla/electron_react_dashboard/master/wiki_assets/data_adapters_screen.png)
-
-The Data adapter should open its configuration UI by recognizing the argument --config_adapter
-
-### Opening Measurement Picker
-When user clicks on the measurement picker button in series editing screen, Electron Dashboard runs the following command
-```
-DummyDataAdapter.exe --show_meas_picker
-```
-* The Data adapter should open its Measurement Picker UI by recognizing the argument --show_meas_picker
-* After user picks the measurement, the adapter should write a string to the console in the format ```[measurementId, measurementName, measurementDescription]``` and close itself. Then Electron Dashboard will do ```JSON.parse``` to get the measurement info.
-
 ### Fetching data from data adapter
 * To fetch data of a measurement Id from data adapter, Electron dashboard will run the following command
 ```
@@ -83,3 +66,19 @@ is executed, the expected timeseries data string in the console would be
 ts1, val1, qual1, ts2, val2, qual2, ts3, val3, qual3, ...
 ```
 where qual should be one of the values in 0,1,2,3. Electron interprets them as ```0=GOOD, 1=BAD, 2=SUSPECT, 3=REPLACED```
+### Opening Data Adapter configuration UI
+When user clicks the Configure adapter button in Data Adapters screen, Electron Dashboard will run the command
+```
+DummyDataAdapter.exe --config_adapter
+```
+![Adapter Config UI](https://raw.githubusercontent.com/nagasudhirpulla/electron_react_dashboard/master/wiki_assets/data_adapters_screen.png)
+
+The Data adapter should open its configuration UI by recognizing the argument --config_adapter
+
+### Opening Measurement Picker
+When user clicks on the measurement picker button in series editing screen, Electron Dashboard runs the following command
+```
+DummyDataAdapter.exe --show_meas_picker
+```
+* The Data adapter should open its Measurement Picker UI by recognizing the argument --show_meas_picker
+* After user picks the measurement, the adapter should write a string to the console in the format ```[measurementId, measurementName, measurementDescription]``` and close itself. Then Electron Dashboard will do ```JSON.parse``` to get the measurement info.
