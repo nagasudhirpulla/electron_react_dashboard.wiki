@@ -2,7 +2,7 @@
 You can support new data sources in Electron Dashboard via **Data Adapters**
 
 * A Data adapter is a plugin to Electron Dashboard through which new data sources can be supported
-* A Data adapter is a just a folder with **manifest.json** file and software files.
+* A Data adapter is just a folder with **manifest.json** file and software files.
 * A snapshot of a sample Data Adapter folder is shown below
 ![Data Adapter Folder Snapshot](https://github.com/nagasudhirpulla/electron_react_dashboard/raw/master/wiki_assets/DataAdapterFolder.png)
 * Sample code for a Data Adapter that serves random data is hosted [here](https://github.com/nagasudhirpulla/electron_dashboard_dummy_data_adapter). You can use this template project to create *your own data adapter*
