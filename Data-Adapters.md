@@ -20,7 +20,8 @@ A sample manifest file can look as shown below
     "multi_meas": false,
     "quality_option": true,
     "is_meas_picker_present": true,
-    "is_adapter_config_ui_present": true
+    "is_adapter_config_ui_present": true,
+    "is_resampling_present": true
 }
 ```
 The following is the description of the manifest.json file properties
@@ -43,6 +44,7 @@ The following is the description of the manifest.json file properties
 
 - **is_adapter_config_ui_present** - Whether data adapter configuration UI is provided by the data adapter
 
+- **is_resampling_present** - Whether data adapter supports resampling
 ### How it works
 ### Fetching data from data adapter
 * To fetch data of a measurement Id from data adapter, Electron dashboard will run the following command
