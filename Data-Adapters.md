@@ -21,7 +21,7 @@ A sample manifest file can look as shown below
     "quality_option": true,
     "is_meas_picker_present": true,
     "is_adapter_config_ui_present": true,
-    "is_resampling_present": true
+    "is_resampling_present": false
 }
 ```
 The following is the description of the manifest.json file properties
