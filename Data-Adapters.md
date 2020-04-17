@@ -51,7 +51,7 @@ The following is the description of the manifest.json file properties
 ```
 DummyDataAdapter.exe --from_time <from_time> --to_time <to_time> --meas_id <meas_id> --resample_period <resample_period>
 ```
-and waits for the result. <meas_id> is the measurement id, <from_time> and <to_time> are the timestamps expressed in UNIX epoch milliseconds, <resample_period> is resample period string in the form of  ```<years>_<months>_<days>_<hrs>_<mins>_<secs>```
+and waits for the result. <meas_id> is the measurement id, <from_time> and <to_time> are the timestamps expressed in UNIX epoch milliseconds, <resample_period> is resample period string in the form of  ```<years>_<months>_<days>_<hrs>_<mins>_<secs>_<millisecs>```
 * Data adapter should write the timeseries data string to console as shown below
 ```
 ts1, val1, ts2, val2, ts3, val3 ...
