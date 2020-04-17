@@ -49,9 +49,9 @@ The following is the description of the manifest.json file properties
 ### Fetching data from data adapter
 * To fetch data of a measurement Id from data adapter, Electron dashboard will run the following command
 ```
-DummyDataAdapter.exe --from_time <from_time> --to_time <to_time> --meas_id <meas_id> --resample_period <resample_period>
+DummyDataAdapter.exe --from_time <from_time> --to_time <to_time> --meas_id <meas_id> --resample_period <resample_period> --resampling_strategy <resampling_strategy>
 ```
-and waits for the result. <meas_id> is the measurement id, <from_time> and <to_time> are the timestamps expressed in UNIX epoch milliseconds, <resample_period> is resample period string in the form of  ```<years>_<months>_<days>_<hrs>_<mins>_<secs>_<millisecs>```
+and waits for the result. <meas_id> is the measurement id, <from_time> and <to_time> are the timestamps expressed in UNIX epoch milliseconds, <resample_period> is resample period string in the form of  ```<years>_<months>_<days>_<hrs>_<mins>_<secs>_<millisecs>```, <resampling_strategy> can be one of ```raw,snap,average,max,min,interpolated```
 * Data adapter should write the timeseries data string to console as shown below
 ```
 ts1, val1, ts2, val2, ts3, val3 ...
